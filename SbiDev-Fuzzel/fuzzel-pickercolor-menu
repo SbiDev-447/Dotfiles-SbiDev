@@ -1,0 +1,10 @@
+#!/bin/bash
+# ~/.local/bin/fuzzel-power-menu
+
+options="HEX\nRGB"
+selected=$(echo -e "$options" | fuzzel --dmenu -l 2 -p "Elige el formato: ")
+
+case "$selected" in
+"HEX") ~/.local/bin/niri-pick-color.sh hex ;;
+"RGB") ~/.local/bin/niri-pick-color.sh rgb ;;
+esac
