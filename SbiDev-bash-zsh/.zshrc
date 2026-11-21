@@ -246,3 +246,4 @@ extracton() {
 # Buscar archivos y directorios
 ff() { find . -type f -iname "*$1*" 2>/dev/null; }
 fdir() { find . -type d -iname "*$1*" 2>/dev/null; }
+export PATH="$PATH:$(go env GOPATH)/bin"

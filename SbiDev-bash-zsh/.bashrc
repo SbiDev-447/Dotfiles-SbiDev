@@ -212,3 +212,4 @@ extracton() {
 # ============================================
 
 [ -f ~/.bash_aliases ] && . ~/.bash_aliases
+export PATH="$PATH:$(go env GOPATH)/bin"
