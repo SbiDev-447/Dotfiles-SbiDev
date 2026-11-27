@@ -166,12 +166,16 @@ binds {
 
     // Lanzadores
     Mod+D                   hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
-    Mod+F1                  hotkey-overlay-title="Run Fuzzel In dmenu MODE" { spawn "~/.local/bin/dmenu"; }
+    Mod+E                  hotkey-overlay-title="Run Fuzzel In dmenu MODE" { spawn "~/.local/bin/dmenu"; }
     Mod+Space               hotkey-overlay-title="File Manager: Thunar" { spawn-sh "thunar"; }
-    Mod+E                   hotkey-overlay-title="Emoji Picker" { spawn "/home/sbi/.local/bin/emojipicker.sh"; }
+    Mod+F1                   hotkey-overlay-title="Emoji Picker" { spawn "/home/sbi/.local/bin/emojipicker.sh"; }
 
     // Seguridad
     Mod+Shift+Q             hotkey-overlay-title="Lock the Screen: swaylock" { spawn "/home/sbi/.local/bin/swaylock-lock-screen"; }
+
+       //Niri Pick Color
+    Mod+F2 {spawn "/home/sbi/.local/bin/niri-pick-color.sh" "hex"; }
+    Mod+F3 {spawn "/home/sbi/.local/bin/niri-pick-color.sh" "rgb"; }
 
     // Utilidades
     Mod+Shift+T             hotkey-overlay-title="Toggle ON/OFF AutoSuspend" { spawn "~/.local/bin/toggle-idle.sh"; }
@@ -179,6 +183,7 @@ binds {
     Mod+W                   hotkey-overlay-title="Open Wallpaper Change Menu" { spawn "/home/sbi/.local/bin/fuzzel-Wallpaper"; }
     Mod+Shift+W             hotkey-overlay-title="Change Wallpaper Randomly" { spawn "sh" "-c" "rm -f /tmp/niri_wallpaper.lock; /home/sbi/.local/bin/niri_wallpaper.sh"; }
 
+ 
     // Overlay
     Mod+F5 { show-hotkey-overlay; }
 
