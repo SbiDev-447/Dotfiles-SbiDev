@@ -9,14 +9,14 @@ waybar = { src = "waybar.css", dst = "~/.config/waybar/colors.css" }
  */
 
 @define-color cursor #CDD6F4;
-@define-color background #1d2021;
-@define-color foreground #CDD6F4;
+@define-color background #0b1019;
+@define-color foreground #C4CBE3;
 @define-color color0 #3c3836;
-@define-color color1 #fb4934;
+@define-color color1 #EA938A;
 @define-color color2 #8ec07c;
-@define-color color3 #d79921;
+@define-color color3 #F9D05F;
 @define-color color4 #83a598;
-@define-color color5 #d3869b;
+@define-color color5 #ECC1CB;
 @define-color color6 #689d6a;
 @define-color color7 #BAC2DE;
 @define-color color8 #504945;

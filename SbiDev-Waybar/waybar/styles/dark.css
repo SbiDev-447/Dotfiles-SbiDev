@@ -68,7 +68,7 @@ window#waybar {
 }
 
 #temperature.critical {
-  color: @color1;
+  color: @alert-critical;
 }
 
 /* ================================
@@ -119,7 +119,7 @@ window#waybar {
 }
 
 #network.disconnected {
-  color: @color1;
+  color: @color7;
 }
 
 #network.wifi {

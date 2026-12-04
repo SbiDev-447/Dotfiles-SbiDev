@@ -2,12 +2,12 @@
 @define-color background #e3d8b8;
 @define-color foreground #06080f;
 @define-color color0 #3c3836;
-@define-color color1 #9d0006;
+@define-color color1 #830F11;
 @define-color color2 #386348;
-@define-color color3 #d79921;
+@define-color color3 #E3B04A;
 @define-color color4 #076678;
-@define-color color5 #7a2f5f;
-@define-color color6 #689d6a;
+@define-color color5 #61003D;
+@define-color color6 #045808;
 @define-color color7 #bdae93;
 @define-color color8 #458588;
 @define-color color9 #a33a00;
@@ -16,6 +16,7 @@
 @define-color color12 #458588;
 @define-color color13 #8ec07c;
 @define-color color14 #83a598;
+@define-color color15 #5A5856;
 @define-color alert-warning #d65d0e;
 @define-color alert-warning-text #a33a00;
 @define-color alert-critical #fb4934;

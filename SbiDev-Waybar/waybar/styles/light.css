@@ -55,6 +55,8 @@ window#waybar {
   color: @foreground;
   background: @color3;
   padding: 6px 10px;
+  border-left: 2px solid @foreground;
+  border-right: 2px solid @foreground;
 }
 
 /* cpu */
@@ -68,7 +70,7 @@ window#waybar {
 }
 
 #temperature.critical {
-  color: @color1;
+  color: @alert-critical;
 }
 
 /* ================================
@@ -83,7 +85,7 @@ window#waybar {
 
 #workspaces button.active,
 #workspaces button.focused {
-  color: @color5;
+  color: @color6;
 }
 
 #workspaces button.urgent {
@@ -119,7 +121,7 @@ window#waybar {
 }
 
 #network.disconnected {
-  color: @color1;
+  color: @color15;
 }
 
 #network.wifi {
@@ -155,12 +157,16 @@ window#waybar {
   color: @foreground;
   background: @color13;
   padding: 6px 10px;
+  border-left: 2px solid @foreground;
+  border-right: 2px solid @foreground;
 }
 
 #pulseaudio.sink.muted,
 #pulseaudio.sink.sink-muted {
   color: @foreground;
   background: @alert-critical;
+  border-left: 2px solid @foreground;
+  border-right: 2px solid @foreground;
 }
 
 /* backlight (módulo nativo) */
@@ -168,6 +174,8 @@ window#waybar {
   color: @foreground;
   background: @color3;
   padding: 6px 10px;
+  border-left: 2px solid @foreground;
+  border-right: 2px solid @foreground;
 }
 
 /* battery — el estado de carga define el fondo; el aviso de bateria baja manda */
@@ -175,6 +183,8 @@ window#waybar {
   color: @foreground;
   background: @color6;
   padding: 6px 10px;
+  border-left: 2px solid @foreground;
+  border-right: 2px solid @foreground;
 }
 
 #battery.discharging {
