@@ -58,3 +58,11 @@
 ### Fastfetch
 - Logos ASCII personalizados (`logoSbiDev.txt`, `logoGengarASCII.txt`, `logoRowlet.txt`, `logoSamurott.txt`, `logoSnorlax.txt`)
 - Módulos: OS, Kernel, Terminal, Packages (apt), Uptime, CPU, Memory, Disk, Battery
+
+### Tmux
+- Configuration file: `SbiDev-Tmux/tmux/tmux.conf`
+- Shared terminal multiplexer configuration for Niri, Sway, and any terminal emulator
+- Uses `Ctrl+a` as the prefix, vi copy mode, mouse support, top status bar, and horizontal/vertical splits with `v` and `d`
+- TPM is tracked as a Git submodule; the other configured plugins are fetched by TPM and ignored by the repository
+- Install plugins from inside Tmux with `Ctrl+a`, then uppercase `I`
+- The default shell is set to `/home/sbi/.nix-profile/bin/zsh`; update both `default-shell` and `default-command` if that path is different on the target system

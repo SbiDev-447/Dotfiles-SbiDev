@@ -9,7 +9,7 @@
 | `Mod+W` | Selector de wallpapers (fuzzel-Wallpaper) |
 | `Mod+Shift+W` | Wallpaper aleatorio siguiente |
 | `Mod+E` | Selector de emojis |
-| `Mod+BackSpace` | Abrir kitty + tmux + nvim en `~/turtleShell` |
+| `Mod+BackSpace` | Abrir Alacritty |
 | `Mod+Space` | Gestor de archivos (Thunar) |
 | `Mod+Shift+T` | Alternar modo ahorro OLED / presentación |
 | `Mod+Shift+Q` | Bloquear pantalla |

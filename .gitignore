@@ -13,3 +13,7 @@ data
 node_modules
 .atl/
 odd/
+
+# TPM downloads the declared plugins here; keep their sources out of the dotfiles.
+/SbiDev-Tmux/tmux/plugins/*
+!/SbiDev-Tmux/tmux/plugins/tpm/

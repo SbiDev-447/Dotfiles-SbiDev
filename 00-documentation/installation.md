@@ -4,7 +4,7 @@
 
 ```bash
 # Dependencias core
-sudo apt install fuzzel swaybg swaylock kitty foot btop fastfetch nmtui brightnessctl
+sudo apt install fuzzel swaybg swaylock kitty foot tmux git btop fastfetch nmtui brightnessctl
 
 # Para el rotador de wallpapers y notificaciones
 sudo apt install libnotify-bin imagemagick
@@ -26,6 +26,7 @@ sudo apt install swayidle wlsunset playerctl
 # Clonar el repositorio
 git clone https://github.com/SbiDev-447/Dotfiles-SbiDev.git
 cd Dotfiles-SbiDev
+git submodule update --init
 
 # Crear ~/.config si no existe
 mkdir -p ~/.config
@@ -44,10 +45,13 @@ ln -s "$PWD/SbiDev-Mako/mako"           ~/.config/mako
 ln -s "$PWD/SbiDev-Swaylock/swaylock"   ~/.config/swaylock
 ln -s "$PWD/SbiDev-NVIM/nvim"           ~/.config/nvim
 ln -s "$PWD/SbiDev-Fastfetch"           ~/.config/fastfetch
+ln -s "$PWD/SbiDev-Tmux/tmux"           ~/.config/tmux
 
 # Enlazar los scripts a ~/.local/bin/
 ./install-scripts.sh
 ```
+
+Tmux uses TPM, which is included as a Git submodule. After linking the configuration and starting Tmux, press `Ctrl+a` followed by uppercase `I` to download the plugins declared in `tmux.conf`. Plugin sources are kept out of the dotfiles repository.
 
 > **Si `ln -s` falla con "File exists"** es porque ya hay una copia de una
 > instalación anterior. Los enlaces no sobrescriben: renombra o borra primero el
@@ -88,6 +92,7 @@ ln -s "$PWD/SbiDev-Fastfetch"           ~/.config/fastfetch
 >
 > - `SbiDev-Kitty/kitty/kitty.conf` → `shell /home/sbi/.nix-profile/bin/zsh`
 > - `SbiDev-Niri/niri/config.kdl` → invoca `niri_wallpaper.sh`, `niri-idle.sh`, `emojipicker.sh` y `swaylock-lock-screen` con ruta absoluta
+> - `SbiDev-Tmux/tmux/tmux.conf` → `default-shell` y `default-command` usan `/home/sbi/.nix-profile/bin/zsh`
 >
 > La alternativa más limpia para el `kitty.conf` y el `config.kdl` es sustituir las rutas por `~/.local/bin/...`, que es justo donde `install-scripts.sh` deja los enlaces.
 >

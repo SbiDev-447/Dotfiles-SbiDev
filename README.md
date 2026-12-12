@@ -1,4 +1,4 @@
-![Wallpapers](./Files/image.webp)
+![Wallpapers](./00-files/image.webp)
 <div align="center">
 
 # Dotfiles by SbiDev-447
@@ -17,6 +17,8 @@
 Cubre personalización de entorno, gestión de energía y ahorro OLED, lanzadores rápidos con **Fuzzel**, barra de estado **Waybar**, terminales **Kitty** & **Alacritty** (tema oscuro y claro) y **Foot** (tema claro SbiDev), editor **Neovim** con **LazyVim** (basado en GentlemanDots) y utilidades CLI propias.
 
 Waybar, Fuzzel, Kitty, Alacritty, Foot, Mako y Neovim son **compartidos**: un solo árbol de configuración sirve a los dos compositores. Solo la configuración del compositor y sus atajos viven aparte, en `SbiDev-Niri/` y `SbiDev-Sway/`.
+
+The repository also includes a shared Tmux setup with TPM-managed plugins.
 </div>
 
 ---
@@ -37,26 +39,28 @@ Waybar, Fuzzel, Kitty, Alacritty, Foot, Mako y Neovim son **compartidos**: un so
 
 | Sección | Descripción |
 |---------|-------------|
-| [🔑 Atajos de Teclado (Niri)](DOCUMENTATION/niri-keybindings.md) | Atajos, modelo de columnas y capturas de pantalla. |
-| [🚀 Scripts](DOCUMENTATION/scripts.md) | Scripts para energía, wallpapers, lanzadores, temas y utilidades CLI. |
-| [⚙️ Configuraciones Incluidas](DOCUMENTATION/configurations.md) | Detalles de Niri, Fuzzel, Neovim, Waybar, Kitty, Alacritty, Foot y Fastfetch. |
-| [🔧 Requisitos e Instalación](DOCUMENTATION/installation.md) | Dependencias, pasos de instalación y explicación de `install-scripts.sh`. |
-| [🐛 Solución de Problemas](DOCUMENTATION/troubleshooting.md) | Soluciones a problemas comunes. |
-| [📄 Licencia](DOCUMENTATION/license.md) | Licencias MIT y GPL-3.0 con los scripts bajo GPL. |
+| [🔑 Atajos de Teclado (Niri)](00-documentation/niri-keybindings.md) | Atajos, modelo de columnas y capturas de pantalla. |
+| [🚀 Scripts](00-documentation/scripts.md) | Scripts para energía, wallpapers, lanzadores, temas y utilidades CLI. |
+| [⚙️ Configuraciones Incluidas](00-documentation/configurations.md) | Detalles de Niri, Fuzzel, Neovim, Waybar, Kitty, Alacritty, Foot, Fastfetch y Tmux. |
+| [🔧 Requisitos e Instalación](00-documentation/installation.md) | Dependencias, pasos de instalación y explicación de `install-scripts.sh`. |
+| [🐛 Solución de Problemas](00-documentation/troubleshooting.md) | Soluciones a problemas comunes. |
+| [Tmux](00-documentation/configurations.md#tmux) | Shared terminal-multiplexer configuration and TPM plugin setup. |
+| [📄 Licencia](00-documentation/license.md) | Licencias MIT y GPL-3.0 con los scripts bajo GPL. |
 
 ---
 
 ## 🚀 Quick Start
 
 1. **Clonar el repositorio**: `git clone https://github.com/SbiDev-447/Dotfiles-SbiDev.git && cd Dotfiles-SbiDev`
-2. **Instalar dependencias**: Consulta [Requisitos e Instalación](DOCUMENTATION/installation.md#dependencias).
-3. **Instalar y configurar**: Ejecuta `./install-scripts.sh` y copia las configuraciones a `~/.config/` siguiendo [Requisitos e Instalación](DOCUMENTATION/installation.md#instalación).
+2. **Inicializar los submódulos**: `git submodule update --init` (incluye TPM para Tmux).
+3. **Instalar dependencias**: Consulta [Requisitos e Instalación](00-documentation/installation.md#dependencias).
+4. **Instalar y configurar**: Ejecuta `./install-scripts.sh` y sigue [Requisitos e Instalación](00-documentation/installation.md#instalación).
 
 ---
 
 ## 📄 Licencia
 
-Este repositorio usa doble licencia: MIT (configuraciones) y GPL-3.0 (scripts específicos). Detalles: [DOCUMENTATION/license.md](DOCUMENTATION/license.md).
+Este repositorio usa doble licencia: MIT (configuraciones) y GPL-3.0 (scripts específicos). Detalles: [00-documentation/license.md](00-documentation/license.md).
 
 <div align="center">
 

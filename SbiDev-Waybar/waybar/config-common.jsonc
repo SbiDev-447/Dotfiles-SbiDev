@@ -123,6 +123,7 @@
     "format-ethernet": "{icon}",
     "format-disconnected": "{icon}",
     "format-disabled": "{icon}",
+    "rfkill": true,
     "interval": 5,
     "tooltip-format": "{essid}\t{gwaddr}",
     "on-click": "/usr/sbin/rfkill toggle wifi",

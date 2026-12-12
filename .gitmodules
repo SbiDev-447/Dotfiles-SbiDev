@@ -1,0 +1,3 @@
+[submodule "SbiDev-Tmux/tmux/plugins/tpm"]
+	path = SbiDev-Tmux/tmux/plugins/tpm
+	url = https://github.com/tmux-plugins/tpm.git
