@@ -214,6 +214,9 @@ alias rm='rm -i'
 alias mv='mv -i'
 alias cp='cp -i'
 
+# Opencode
+alias opencode-next='XDG_CONFIG_HOME="$HOME/.config/opencode-next" opencode --standalone'
+
 # ============================================
 # 6. FUNCIONES ÚTILES
 # ============================================
@@ -246,4 +249,10 @@ extracton() {
 # Buscar archivos y directorios
 ff() { find . -type f -iname "*$1*" 2>/dev/null; }
 fdir() { find . -type d -iname "*$1*" 2>/dev/null; }
+
+# go
 export PATH="$PATH:$(go env GOPATH)/bin"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
