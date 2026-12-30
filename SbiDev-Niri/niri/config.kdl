@@ -103,6 +103,7 @@ layout {
     shadow { off; }
 
     background-color "#0b1019"
+    fullscreen-backdrop-color "#0b1019"
 }
 
 // ============================================================================
@@ -224,6 +225,7 @@ binds {
 
     Mod+O repeat=false { toggle-overview; }
     Mod+Q repeat=false { close-window; }
+    Alt+F4 repeat=false { close-window; }
 
     // Foco: columnas
     Mod+Left                { focus-column-left; }
@@ -273,6 +275,16 @@ binds {
     Mod+Shift+Ctrl+J        { move-column-to-monitor-down; }
     Mod+Shift+Ctrl+K        { move-column-to-monitor-up; }
 
+    // Mover workspace a monitor
+    Mod+Shift+Ctrl+Alt+Left  { move-workspace-to-monitor-left; }
+    Mod+Shift+Ctrl+Alt+Right { move-workspace-to-monitor-right; }
+    Mod+Shift+Ctrl+Alt+H     { move-workspace-to-monitor-left; }
+    Mod+Shift+Ctrl+Alt+L     { move-workspace-to-monitor-right; }
+    Mod+Shift+Ctrl+Alt+Down  { move-workspace-to-monitor-down; }
+    Mod+Shift+Ctrl+Alt+Up    { move-workspace-to-monitor-up; }
+    Mod+Shift+Ctrl+Alt+J     { move-workspace-to-monitor-down; }
+    Mod+Shift+Ctrl+Alt+K     { move-workspace-to-monitor-up; }
+
     // ====================================================================
     //                         WORKSPACES
     // ====================================================================
@@ -294,6 +306,12 @@ binds {
     Mod+Shift+Page_Up       { move-workspace-up; }
     Mod+Shift+U             { move-workspace-down; }
     Mod+Shift+I             { move-workspace-up; }
+
+    // Mover columna a workspace nuevo (abajo/arriba del actual)
+    Mod+Ctrl+Shift+Page_Down { move-column-to-new-workspace-below; }
+    Mod+Ctrl+Shift+Page_Up   { move-column-to-new-workspace-above; }
+    Mod+Ctrl+Shift+U         { move-column-to-new-workspace-below; }
+    Mod+Ctrl+Shift+I         { move-column-to-new-workspace-above; }
 
     // Foco por número
     Mod+1 { focus-workspace 1; }
@@ -338,6 +356,9 @@ binds {
     Mod+Ctrl+Shift+WheelScrollDown  { move-column-right; }
     Mod+Ctrl+Shift+WheelScrollUp    { move-column-left; }
 
+    // Touchpad
+    XF86TouchpadToggle repeat=false { toggle-touchpad; }
+
     // ====================================================================
     //                     GESTIÓN DE VENTANAS
     // ====================================================================
@@ -376,6 +397,10 @@ binds {
 
     // Tabbed
     Mod+B                   { toggle-column-tabbed-display; }
+
+    // Paneles layer-shell (waybar, fuzzel)
+    Ctrl+Alt+Tab            { focus-panel-next; }
+    Ctrl+Alt+Shift+Tab      { focus-panel-previous; }
 
     // ====================================================================
     //                     CAPTURAS DE PANTALLA

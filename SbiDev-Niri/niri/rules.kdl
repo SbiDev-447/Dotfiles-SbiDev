@@ -98,6 +98,7 @@ window-rule {
     match app-id="org.chromium.Chromium" title="^Picture-in-Picture$"
     open-floating true
     open-focused true
+    on-xdg-activate "set-urgent"
 }
 
 // -- Selectores de perfil de LibreWolf --
