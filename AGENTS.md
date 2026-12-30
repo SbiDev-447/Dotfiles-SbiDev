@@ -16,6 +16,8 @@
 
 - Prioritize Niri's native mechanisms (KDL configuration, `niri msg`, *layer-shell*) over generic X11 tools.
 
+- The niri source tree is checked out locally at `../niri-src/` (`/mnt/Apps/niri-src`), at the tag matching the installed release (`niri --version`). Read it for configuration options, default binds, and release changes (`docs/wiki/`, `niri-config/src/`, `resources/default-config.kdl`) before searching the web.
+
 - Reusing existing system infrastructure (portals, systemd user units, Wayland protocols) is acceptable, but customize it rather than duplicating it. We do not want to negatively impact other desktop environments simply by prioritizing Niri.
 
 - If a change might affect another desktop environment, indicate this before applying it.
