@@ -13,12 +13,6 @@ layer-rule {
     block-out-from "screen-capture"
 }
 
-// -- Global: esquinas redondeadas --
-window-rule {
-    geometry-corner-radius 8
-    clip-to-geometry true
-}
-
 // -- Alacritty --
 window-rule {
     match app-id="Alacritty"
